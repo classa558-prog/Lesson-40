@@ -1,0 +1,37 @@
+from tkinter import *
+Window = Tk()
+Window.title("Root Window")
+Window.geometry("400x400")
+label_master = Label(master=Window, text = "Welcome to the denomination calculator.", fg = "white", bg="blue")
+label_master.pack()
+def Topwin():
+    Top_window = Toplevel()
+    Top_window.geometry("400x400")
+    Top_window.title("Denomination Calculator")
+    l_info = Label(text = "Enter the amount to be calculated:", fg = "white", bg = "blue") 
+    l_info.pack()
+    entry1 = Entry(master=Top_window, width = 20)
+    entry1.pack()
+    button2 = Button(master=Top_window, text = "Calculate", fg = "blue", bg = "white")
+    button2.pack()
+    l_start = Label(master=Top_window, text = "The denominations are:", fg = "white", bg = "blue")
+    l_start.place(x = 10, y = 100)
+    l1 = Label(master=Top_window, text = "500: ", fg = "white", bg = "blue")
+    l1.place(x = 10, y = 130)
+    l2 = Label(master=Top_window, text = "100: ", fg = "white", bg = "blue")
+    l2.place(x = 10, y = 160)
+    l3 = Label(master=Top_window, text = "50: ", fg = "white", bg = "blue")
+    l3.place(x = 10, y = 190)
+    e1 = Entry(master=Top_window, width = 20)
+    e1.place(x = 100, y = 130)
+    e2 = Entry(master=Top_window, width = 20)
+    e2.place(x = 100, y = 160)
+    e3 = Entry(master=Top_window, width = 20)
+    e3.place(x = 100, y = 190)
+
+
+
+button_master = Button(master=Window, text = "Open Denomination calculator:", fg = "blue", bg = "white", command = Topwin)
+
+button_master.pack()
+Window.mainloop()
